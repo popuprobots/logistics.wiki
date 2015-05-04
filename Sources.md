@@ -30,7 +30,7 @@ If you need hardware, and the specs are known, then these guys are the best. McM
 
 https://www.fastenal.com/home
 
-If you need nuts and bolts, and want something more reasonable than the above, then consider these guys.  There are several retain outlets in the area, and if you order something online, they'll ship to the nearest location for free.  Probably the best combination of price vs. availability for fasteners and related hardware, assuming there's a storefront near your.
+If you need nuts and bolts, and want something more reasonable than the above, then consider these guys.  There are several retail outlets in the area, and if you order something online, they'll ship to the nearest location for free.  Probably the best combination of price vs. availability for fasteners and related hardware, assuming there's a storefront near you.
 
 
 
