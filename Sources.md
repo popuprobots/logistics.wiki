@@ -4,7 +4,7 @@ Electronics:
 
 http://sparkfun.com
 
-If there's a chip that you're interested, Sparkfun is probably destination #1.  Shipping is not as fast as others, but if you're willing to dig in, the docs and schematics are above most.
+If there's a chip that you're interested in, Sparkfun is probably destination #1.  Shipping is not as fast as others, but if you're willing to dig in, the docs and schematics are above most.
 
 http://adafruit.com
 
